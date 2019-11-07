@@ -38,11 +38,11 @@ Let's first see what we can do with Light-HLS in the research about HLS.
 
 ## Category:
 
-**[Installation of Light-HLS](https://github.com/zslwyuan/Light-HLS#installation-of-light-hls)**
+**[Installation of Light-HLS](https://github.com/zslwyuan/Light-HLS/wiki/Installation-of-Light-HLS)**
 
-**[Usage of Light-HLS](https://github.com/zslwyuan/Light-HLS#usage-of-light-hls)**
+**[Usage of Light-HLS](https://github.com/zslwyuan/Light-HLS/wiki/Usage-of-Light-HLS)**
 
-**[Implementation of Light-HLS and Further development](https://github.com/zslwyuan/Light-HLS#implementation-of-light-hls-and-further-development)**
+**[Implementation of Light-HLS and Further development](https://github.com/zslwyuan/Light-HLS/wiki/Implementation-of-Light-HLS-and-Further-Development)**
 
 
 ## Good Good Study Day Day Up \(^o^)/~
