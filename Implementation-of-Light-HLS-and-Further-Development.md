@@ -1,16 +1,13 @@
-
-## [Implementation of Light-HLS and Further development]
-
 ### The Overview of Light-HLS Implementation
 
 As shown in **[Light_HLS_Top.cc](https://github.com/zslwyuan/Light-HLS/blob/master/Tests/Light_HLS_Top/Light_HLS_Top.cc)**, the procedure of Light-HLS contains mainly four steps:
 
-1. [Clang part for Front-End Processing](https://github.com/zslwyuan/Light-HLS#1-clang-part-for-front-end-processing): 
+1. [Clang part for Front-End Processing](https://github.com/zslwyuan/Light-HLS/wiki/Implementation-of-Light-HLS-and-Further-Development#1-clang-part-for-front-end-processing): 
 
          extract the information of arrays in the source code   
          set labels for each loop in the source code   
 
-2. [Front-End Passes for FPGA-Oriented Optimizations and Transformation](https://github.com/zslwyuan/Light-HLS#2-front-end-passes-for-fpga-oriented-optimizations-and-transformation):     
+2. [Front-End Passes for FPGA-Oriented Optimizations and Transformation](https://github.com/zslwyuan/Light-HLS/wiki/Implementation-of-Light-HLS-and-Further-Development#2-front-end-passes-for-fpga-oriented-optimizations-and-transformation):     
 
          
          Function Level: Function Instantiation     
@@ -19,12 +16,12 @@ As shown in **[Light_HLS_Top.cc](https://github.com/zslwyuan/Light-HLS/blob/mast
          Memory Access Level:  GEPLowering / Redundant Access Removal
 
 
-3. [Front-End Passes just before Back-End Analysis](https://github.com/zslwyuan/Light-HLS#3-front-end-passes-just-before-back-end-analysis):
+3. [Front-End Passes just before Back-End Analysis](https://github.com/zslwyuan/Light-HLS/wiki/Implementation-of-Light-HLS-and-Further-Development#3-front-end-passes-just-before-back-end-analysis):
 
          map the IR loops to the loop labels in the source code for the configurations of loops. 
          mainly account for inserting MUX for the accesses to array partitions.   
 
-4. [Backend-end Pass](https://github.com/zslwyuan/Light-HLS#4-backend-end-pass)
+4. [Backend-end Pass](https://github.com/zslwyuan/Light-HLS/wiki/Implementation-of-Light-HLS-and-Further-Development#4-backend-end-pass)
 
          for scheduling and binding       
          After running this Pass, the information will be stored in
