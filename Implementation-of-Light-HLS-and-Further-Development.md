@@ -1,5 +1,5 @@
 
-## [Implementation of Light-HLS and Further development](https://github.com/zslwyuan/Light-HLS#implementation-of-light-hls-and-further-development)
+## [Implementation of Light-HLS and Further development]
 
 ### The Overview of Light-HLS Implementation
 
