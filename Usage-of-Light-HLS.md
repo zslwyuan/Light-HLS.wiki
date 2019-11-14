@@ -24,3 +24,19 @@ In Light-HLS, many useful hints or informations are provided in runtime public v
 An example of Light-HLS for general HLS design space exploration for optimal HLS directive settings is implememnted **[here](https://github.com/zslwyuan/Light-HLS/tree/master/Tests/LLVM_exp17_HI_HLSDirectiveDSE)**.
 
 Another example is **[Hi-ClockFlow](https://github.com/zslwyuan/Hi-ClockFlow)**, a tool which searches for the configuration of clock settings and HLS directives for the multi-clock dataflow.
+
+***
+
+**usage example**
+
+      When built, most test executables can be used like below but please check the source code for confirmation.
+      (1) ./Light_HLS_Top  <C/C++ FILE> <top_function_name>  <configuration_file> [DEBUG]
+      or
+      (2) ./LLVM_expXXXXX  <C/C++ FILE> <top_function_name>  <configuration_file> [DEBUG]
+      or
+      (3) ./LLVM_expXXXXX  <C/C++ FILE> <top_function_name>   
+      or
+      (4) ./LLVM_expXXXXX  <IR FILE>
+
+
+***
