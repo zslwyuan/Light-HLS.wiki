@@ -27,6 +27,8 @@
 
 6. As you can notice in the usage examples, Light-HLS can run with DEBUG flag and lots of information during the HLS procedure will be dumped for analysis.
 
+***
+
 **Advanced Usage for Design Optimization:**
 
 In Light-HLS, many useful hints or information are provided in runtime public variables or dumped log files for further optimization. 
