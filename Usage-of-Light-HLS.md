@@ -1,4 +1,20 @@
-**For general evaluation of a design:**
+
+**Direct Usage Example**
+
+      When built, most test executables can be used like below but please check the source code for confirmation.
+      (1) ./Light_HLS_Top  <C/C++ FILE> <top_function_name>  <configuration_file> [DEBUG]
+      or
+      (2) ./LLVM_expXXXXX  <C/C++ FILE> <top_function_name>  <configuration_file> [DEBUG]
+      or
+      (3) ./LLVM_expXXXXX  <C/C++ FILE> <top_function_name>   
+      or
+      (4) ./LLVM_expXXXXX  <C/C++ FILE>
+
+
+***
+
+
+**Advanced Usage for General Evaluation of a Design:**
 
 1. download the repository (entire project)
 2. the organization of this repository is: (1) basic functions and passes are implemented in the directory **["Implementations"](https://github.com/zslwyuan/Light-HLS/tree/master/Implementations)**. Nearly all the directories have their own README file to explain the directory. (2) experiments are tested in the directory **["Test"](https://github.com/zslwyuan/Light-HLS/tree/master/Tests)**. (3) by making a "build" directory and using CMake in each experiment directory (e.g. **[this one](https://github.com/zslwyuan/Light-HLS/tree/master/Tests/LLVM_exp5_SimpleTimingAnalysis/)**), executable can be generated and tried. (hint: cmake .. & make)  (4) for user's convenience, we prepare some scripts for example, **BuildAllFiles.sh**, which will build all the projects, **CleanBuiltFiles.sh**, which will clean all the built files to shrink the size of the directories, and **Build.sh** in test directory, which will just build one test project. All these scripts can be run directly.
@@ -11,7 +27,7 @@
 
 6. As you can notice in the usage examples, Light-HLS can run with DEBUG flag and lots of information during the HLS procedure will be dumped for analysis.
 
-**For optimization:**
+**Advanced Usage for Design Optimization:**
 
 In Light-HLS, many useful hints or information are provided in runtime public variables or dumped log files for further optimization. 
 
@@ -25,20 +41,6 @@ In Light-HLS, many useful hints or information are provided in runtime public va
 An example of Light-HLS for general HLS design space exploration for optimal HLS directive settings is implemented **[here](https://github.com/zslwyuan/Light-HLS/tree/master/Tests/LLVM_exp17_HI_HLSDirectiveDSE)**. With initial parameters and constraints given in configuration file ([example](https://github.com/zslwyuan/Light-HLS/blob/master/Tests/LLVM_exp17_HI_HLSDirectiveDSE/conv_settings/conv_config.txt)), the DSE flow will heuristically search for the optimal HLS directive setting for the application.
 
 Another example is **[Hi-ClockFlow](https://github.com/zslwyuan/Hi-ClockFlow)**, a tool which searches for the configuration of clock settings and HLS directives for the multi-clock dataflow. With initial parameters and constraints given in configuration file ([example](https://github.com/zslwyuan/Light-HLS/blob/master/Tests/Hi_ClockFlow/convs_settings/conv_config.txt)), the DSE flow will heuristically search for the optimal HLS directive setting and the clock settings for the modules in the application.
-
-
-***
-
-**usage example**
-
-      When built, most test executables can be used like below but please check the source code for confirmation.
-      (1) ./Light_HLS_Top  <C/C++ FILE> <top_function_name>  <configuration_file> [DEBUG]
-      or
-      (2) ./LLVM_expXXXXX  <C/C++ FILE> <top_function_name>  <configuration_file> [DEBUG]
-      or
-      (3) ./LLVM_expXXXXX  <C/C++ FILE> <top_function_name>   
-      or
-      (4) ./LLVM_expXXXXX  <C/C++ FILE>
 
 
 ***
