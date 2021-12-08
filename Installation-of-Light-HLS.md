@@ -3,7 +3,7 @@
 
 1. Install LLVM-9.0.0 or LLVM-11.0.0: 
 
-(1) Download LLVM-1 (or LLVM-11 by git clone https://github.com/llvm/llvm-project.git), 
+(1) Download LLVM-11
 
 ```
 git clone -b master https://github.com/llvm/llvm-project.git
