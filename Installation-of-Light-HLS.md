@@ -3,10 +3,16 @@
 
 1. Install LLVM-9.0.0 or LLVM-11.0.0: 
 
-    (1) Download LLVM-9 (or LLVM-11 by git clone https://github.com/llvm/llvm-project.git), 
+    (1) Download LLVM-1 (or LLVM-11 by git clone https://github.com/llvm/llvm-project.git), 
+`
+git clone -b master https://github.com/llvm/llvm-project.git
+git checkout 1ab092b75859137c48d279a137fe5dce61a925b6
+`
 
-    (2) cmake (cmake -G "Unix Makefiles" -DLLVM_ENABLE_PROJECTS="clang;lldb;compiler-rt;lld;polly;debuginfo-tests" ../LLVM_src/llvm/) 
-
+    (2) do cmake
+`
+cmake -G "Unix Makefiles" -DLLVM_ENABLE_PROJECTS="clang;lldb;compiler-rt;lld;polly;debuginfo-tests" ../LLVM_src/llvm/
+`
     (3) make (make -j8) 
 
     (4) and install it (sudo make install). 
